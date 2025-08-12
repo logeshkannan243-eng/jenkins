@@ -8,7 +8,7 @@ pipeline{
         }
         stage('hello'){
             steps{
-                bat ' "c:\\Windows\\System32\\cmd.exe" /c python demoxy.py'
+                bat ' "c:\\Windows\\System32\\cmd.exe" /c python demoxy.py %X_value% %Y_value%'
             }
         }
     }
